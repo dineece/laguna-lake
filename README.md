@@ -1,4 +1,4 @@
 # laguna-lake
-uploaded code for Temperature Analysis
+uploaded code for Temperature Analysis; code includes analysis for thermal advection
 
-uploaded codes for Rainfall Analysis
+uploaded codes for Rainfall Analysis; code includes analysis for divergence/convergence
